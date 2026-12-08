@@ -1,0 +1,278 @@
+﻿<data>
+	<cart name="Addams Family" filename="AddamsFamily" versions="3"/>
+	<cart name="Adventures In The Magic Kingdom" filename="AdventuresInTheMagicKingdom" versions=""/>
+	<cart name="Adventure Island 2" filename="AdventureIsland2" versions=""/>
+	<cart name="Adventure Island 3" filename="AdventureIslandIII" versions="4"/>
+	<cart name="Adventures of Lolo 2" filename="AdventuresOfLolo2" versions=""/>	
+	<cart name="Aladdin" filename="Aladdin" versions="3"/>
+	<cart name="Aladdin 2" filename="Aladdin2" versions=""/>
+	<cart name="Aladdin 3" filename="Aladdin3" versions=""/>
+	<cart name="Alien 3" filename="Alien3" versions=""/>
+	<cart name="American Race Cars" filename="AmericanRaceCars" versions=""/>
+	<cart name="Arkanoid" filename="Arkanoid" versions="4"/>
+	<cart name="B-Wings" filename="Bwings" versions=""/>
+	<cart name="Bad Dudes" filename="BadDudes" versions=""/>
+	<cart name="Ball Story" filename="BallStory" versions=""/>
+	<cart name="Bartman" filename="Bartman" versions=""/>
+	<cart name="Batman" filename="Batman" versions=""/>
+	<cart name="Batman 2" filename="Batman2" versions="3"/>
+	<cart name="Batman Returns" filename="BatmanReturns" versions="5"/>
+	<cart name="Battle City" filename="BattleCity" versions="2"/>
+	<cart name="Battleship" filename="Battleship" versions=""/>
+	<cart name="Battletoads and Double Dragon" filename="BattletoadsDoubleDr" versions="2"/>
+	<cart name="Beetlejuice" filename="Beetlejuice" versions=""/>
+	<cart name="Best of the Best" filename="BestOfTheBest" versions="2"/>
+	<cart name="Binary Land" filename="BinaryLand" versions=""/>
+	<cart name="Bomber King" filename="BomberKing" versions=""/>
+	<cart name="Bucky O'Hare" filename="BuckyOHare" versions="2"/>
+	<cart name="Bugs Bunny Crazy Castle" filename="BugsBunnyCrazyCastle" versions="2"/>
+	<cart name="Bugs Bunny Birthday Blowout" filename="BugsBunnyBirthdayBlowout" versions=""/>
+	<cart name="Captain America" filename="CaptainAmerica" versions="2"/>
+	<cart name="Captain Skyhawk" filename="CaptainSkyhawk" versions="2"/>
+	<cart name="Castlevania" filename="Castlevania" versions="3"/>
+	<cart name="Castlevania 2" filename="Castlevania2" versions=""/>
+	<cart name="Chessmaster" filename="Chessmaster" versions="2"/>
+	<cart name="Chip And Dale" filename="ChipAndDale" versions="6"/>
+	<cart name="Chip And Dale 2" filename="ChipAndDale2" versions="4"/>
+	<cart name="Circus Charlie" filename="CircusCharlie" versions=""/>
+	<cart name="Contra" filename="Contra" versions=""/>
+	<cart name="Contra 24 in 1" filename="Contra24in1" versions=""/>
+	<cart name="Contra 4 in 1" filename="Contra4in1" versions="2"/>
+	<cart name="Crossfire" filename="Crossfire" versions="2"/>
+	<cart name="Darkman" filename="Darkman" versions=""/>
+	<cart name="Darkwing Duck" filename="DarkwingDuck" versions="4"/>
+	<cart name="Digger" filename="Digger" versions="3"/>
+	<cart name="Disneyland Adventures 2" filename="DisneylandAdventures2" versions="2"/>
+	<cart name="Dodgeball" filename="Dodgeball" versions=""/>
+	<cart name="Donkey Kong" filename="DonkeyKong" versions=""/>
+	<cart name="Double Dragon 2" filename="DoubleDragon2" versions=""/>
+	<cart name="Double Dragon 3" filename="DoubleDragon3" versions="2"/>
+	<cart name="Double Dribble" filename="DoubleDribble" versions="2"/>
+	<cart name="Dracula" filename="Dracula" versions="2"/>
+	<cart name="Dragonball" filename="Dragonball" new="true" versions=""/>
+	<cart name="Dream Master" filename="DreamMaster" versions=""/>
+	<cart name="Dr.Mario" filename="DrMario" versions=""/>
+	<cart name="Duck Hunt" filename="DuckHunt" versions="2"/>
+	<cart name="Duck Tales" filename="DuckTales" versions="5"/>
+	<cart name="Duck Tales 2" filename="DuckTales2" versions="3"/>
+	<cart name="Dunk Heroes" filename="DunkHeroes" versions=""/>
+	<cart name="Excite Bike" filename="ExciteBike" versions=""/>
+	<cart name="FBI Policeman 2 (Golgo 13)" filename="FBIPoliceman" versions=""/>
+	<cart name="F1 Race" filename="F1Race" versions="2"/>
+	<cart name="F1 Sensation" filename="F1Sensation" versions="3"/>
+	<cart name="Felix The Cat" filename="Felix" new="true" versions=""/>
+	<cart name="Ferrari" filename="Ferrari" versions="2"/>
+	<cart name="Final Mission" filename="FinalMission" versions=""/>
+	<cart name="Fire Bird" filename="FireBird" versions=""/>
+	<cart name="Flash And Batman" filename="FlashAndBatman" versions=""/>
+	<cart name="Flintstones, The - The Rescue of Dino and Hoppy" filename="TheFlintstones" versions="2"/>
+	<cart name="G.I. Joe 2" filename="GIJoe2" versions=""/>
+	<cart name="Galaga" filename="Galaga" versions="2"/>
+	<cart name="New Ghostbusters 2" filename="Ghostbusters2" versions=""/>
+	<cart name="Ghosts And Goblins" filename="GhostsAndGoblins" versions="4"/>
+	<cart name="Goal!" filename="Goal" versions=""/>
+	<cart name="Gold Medal" filename="GoldMedal" versions=""/>
+	<cart name="Golden Axe 4" filename="GoldenAxe4" versions=""/>
+	<cart name="Goonies" filename="Goonies" versions=""/>
+	<cart name="Gun Dec" filename="GunDec" versions=""/>
+	<cart name="Gotcha" filename="Gotcha" versions=""/>
+	<cart name="Green Beret" filename="GreenBeret" versions="3"/>
+	<cart name="Heavy Barrel" filename="HeavyBarrel" versions=""/>
+	<cart name="Highway Star" filename="HighwayStar" versions="4"/>
+	<cart name="Hogan's Alley" filename="HogansAlley" versions=""/>
+	<cart name="Hook" filename="Hook" versions="2"/>
+	<cart name="Hunt For Red October" filename="HuntForRedOctober" versions="2"/>
+	<cart name="Ice Climber" filename="IceClimber" versions="2"/>
+	<cart name="Immortal" filename="Immortal" versions=""/>
+	<cart name="Iron Tank" filename="IronTank" new="true" versions=""/>
+	<cart name="Jackal" filename="Jackal" versions="3"/>
+	<cart name="Jackie Chan" filename="JackieChan" versions="3"/>
+	<cart name="James Bond Jr" filename="JamesBondJr" versions=""/>
+	<cart name="Jetsons, The" filename="TheJetsons" versions="2"/>
+	<cart name="Joe And Mac" filename="JoeAndMac" versions=""/>
+	<cart name="Jumpin Kid" filename="JumpinKid" versions=""/>
+	<cart name="Jungle Book" filename="JungleBook" versions=""/>
+	<cart name="Jurassic Park" filename="JurassicPark" versions="5"/>
+	<cart name="Kage" filename="Kage" versions="2"/>
+	<cart name="Karateka" filename="Karateka" versions=""/>
+	<cart name="Kid Kool" filename="KidKool" versions=""/>
+	<cart name="Kitty Cat" filename="KittyCat" versions=""/>
+	<cart name="Last Ninja" filename="LastNinja" versions=""/>
+	<cart name="Lemmings" filename="Lemmings" versions="2"/>
+	<cart name="Life Force" filename="LifeForce" versions=""/>
+	<cart name="Little Mermaid" filename="LittleMermaid" versions="5"/>
+	<cart name="Little Ninja Brothers" filename="LittleNinjaBrothers" versions=""/>
+	<cart name="Mach Rider" filename="MachRider" versions="3"/>
+	<cart name="Magic Jewelry" filename="MagicJewelry" versions=""/>
+	<cart name="Mappy" filename="Mappy" versions="2"/>
+	<cart name="Mario Fighter" filename="MarioFighter" versions="3"/>
+	<cart name="Max Warrior" filename="MaxWarrior" versions=""/>
+	<cart name="Mechanized Attack 2" filename="MechanizedAttack2" versions="3"/>
+	<cart name="Metal Gear" filename="MetalGear" versions=""/>
+	<cart name="Mickey Mouse" filename="MickeyMouse" versions=""/>
+	<cart name="Mickey Mouse 3" filename="MickeyMouse3" versions="4"/>
+	<cart name="Mickey Mouse In Numberland" filename="MickeyInNumberland" versions=""/>
+	<cart name="Mickey Mouse Safari in Letterland" filename="MickeyMouseSafari" versions="3"/>
+	<cart name="Mighty Final Fight" filename="MightyFinalFight" versions=""/>
+	<cart name="Miracle Ropit's Adventure In 2100" filename="MiracleRopitsAdventureIn2100" versions=""/>
+	<cart name="Mission Impossible" filename="MissionImpossible" versions="3"/>
+	<cart name="Monster Truck Rally" filename="MonsterTruckRally" versions=""/>
+	<cart name="Mortal Amrs (Codename Viper)" filename="MortalAmrs" versions=""/>
+	<cart name="Mortal Kombat 3" filename="MortalKombat3" versions=""/>
+	<cart name="Mortal Kombat IV" filename="MortalKombatIV" versions=""/>
+	<cart name="Nekketsu Downtown Monogatari" filename="NekketsuDowntownMonogatari" versions="2"/>
+	<cart name="New Ghostbusters 2" filename="NewGhostbusters2_v2" versions=""/>
+	<cart name="Ninja Cat" filename="NinjaCat" versions=""/>
+	<cart name="Ninja Ryukendn 2" filename="NinjaGaiden2" versions=""/>
+	<cart name="Ninja Ryukendn 4" filename="NinjaRyukendn4" versions=""/>
+	<cart name="NYankies" filename="NYankies" versions=""/>
+	<cart name="Operation Wolf" filename="OperationWolf" versions="2"/>
+	<cart name="Pacman" filename="Pacman" versions="2"/>
+	<cart name="Poker" filename="Poker" versions=""/>
+	<cart name="Power Blade" filename="PowerBlade" versions=""/>
+	<cart name="Power Blazer" filename="PowerBlazer" versions=""/>
+	<cart name="Prince Of Persia" filename="PrinceOfPersia" versions="6"/>
+	<cart name="Punch Out" filename="PunchOut" versions=""/>
+	<cart name="Ren And Stimpy Show Buckeroos" filename="RenAndStimpyShow" new="true" versions=""/>
+	<cart name="Revolution Heroes" filename="RevolutionHeroes" versions=""/>
+	<cart name="Road Fighter" filename="RoadFighter" versions="3"/>
+	<cart name="Robocop" filename="Robocop" versions=""/>
+	<cart name="Robocop 2" filename="Robocop2" versions="5"/>
+	<cart name="Robocop 4" filename="Robocop4" versions="3"/>
+	<cart name="Rockman" filename="Rockman" versions=""/>
+	<cart name="Rockman 4" filename="Rockman4" versions=""/>
+	<cart name="SaintSeiya" filename="SaintSeiya" versions=""/>
+	<cart name="Sesame Street 123 ABC" filename="SesameStreet123ABC" versions=""/>
+	<cart name="Shooting Range" filename="ShootingRange" versions=""/>
+	<cart name="Side Pocket" filename="SidePocket" versions="4"/>
+	<cart name="Sky Destroyer" filename="SkyDestroyer" versions="4"/>
+	<cart name="Soccer" filename="Soccer" versions=""/>
+	<cart name="Solomon's Key" filename="SolomonKey_v3" versions=""/>
+	<cart name="Solomon's Key 2" filename="SolomonsKey2" versions="3"/>
+	<cart name="Star Force" filename="StarForce" versions="2"/>
+	<cart name="Star Trek: The Next Generation" filename="StarTrek" versions=""/>
+	<cart name="Stick Hunter" filename="StickHunter" versions="2"/>
+	<cart name="Street Fighter IV" filename="StreetFighterIV" versions=""/>
+	<cart name="Super Basketball" filename="SuperBasketball" versions="3"/>
+	<cart name="Super Contra (6 in 1)" filename="SuperContra6in1" versions="4"/>
+	<cart name="Super Contra" filename="SuperContra" versions=""/>
+	<cart name="Super Fighter 3" filename="SuperFighter3" versions=""/>
+	<cart name="Super Fighter IV" filename="SuperFighterIV" versions="2"/>
+	<cart name="Super Mario Bros" filename="SuperMario" versions="5"/>
+	<cart name="Super Mario Bros 2" filename="SuperMarioBros2" versions=""/>
+	<cart name="Super Mario Bros 3" filename="SMB3" versions="3"/>
+	<cart name="Super Mario Bros 6" filename="SuperMarioBros6" versions=""/>
+	<cart name="Super Mario Bros 13" filename="SuperMarioBros13" versions=""/>
+	<cart name="Super Mario Bros 16 (Joe And Mac hack)" filename="SuperMarioBros16" versions="3"/>
+	<cart name="Super Spy Hunter" filename="SuperSpyHunter" versions=""/>
+	<cart name="Superman" filename="superman" versions=""/>
+	<cart name="Superman" filename="Superman_v2" versions=""/>
+	<cart name="Super Resque Robocop 3 (Shatterhand)" filename="SuperResqueRobocop3" versions="4"/>
+	<cart name="Sword Master" filename="SwordMaster" versions=""/>
+	<cart name="TaleSpin" filename="TaleSpin" versions="5"/>
+	<cart name="Teenage Mutant Ninja Turtles" filename="tmnt" versions="3"/>
+	<cart name="Teenage Mutant Ninja Turtles 2" filename="tmnt2" versions="5"/>
+	<cart name="Teenage Mutant Ninja Turtles 3" filename="tmnt3" versions="10"/>
+	<cart name="Teenage Mutant Ninja Turtles Tournament Fighters" filename="tmnt4" versions="2"/>
+	<cart name="Tennis" filename="Tennis" versions="5"/>
+	<cart name="Terminator" filename="Terminator" versions=""/>
+	<cart name="Terminator 2" filename="Terminator2" versions="2"/>
+	<cart name="Tetris" filename="Tetris" versions="2"/>
+	<cart name="The Goonies" filename="TheGoonies" versions=""/>
+	<cart name="Time Diver" filename="TimeDiver" versions=""/>
+	<cart name="Time Diver Avenger" filename="TimeDiverAvenger" versions=""/>
+	<cart name="Tiny Toon Adventures" filename="TinyToonAdventures" versions="5"/>
+	<cart name="Tiny Toon 2" filename="TinyToon2" versions="3"/>
+	<cart name="Total Recall" filename="TotalRecall" versions=""/>
+	<cart name="To The Earth" filename="ToTheEarth" versions="2"/>
+	<cart name="Toki" filename="Toki" versions=""/>
+	<cart name="Tom And Jerry" filename="TomAndJerry" versions="7"/>
+	<cart name="Top Gun" filename="TopGun" versions="2"/>
+	<cart name="Top Gun 2" filename="TopGun2" versions="5"/>
+	<cart name="Top Gun 3" filename="TopGun3" versions="2"/>
+	<cart name="Totally Rad" filename="TotallyRad" versions=""/>
+	<cart name="Treasure Master" filename="TreasureMaster" versions=""/>
+	<cart name="Trojan" filename="Trojan" versions=""/>
+	<cart name="Twin Eagle" filename="TwinEagle" versions=""/>
+	<cart name="Ultimate Stuntman" filename="UltimateStuntman" versions=""/>
+	<cart name="Urban Champion" filename="UrbanChampion" versions=""/>
+	<cart name="Urban Strike (Cobra Command hack)" filename="UrbanStrike" versions="2"/>
+	<cart name="Werewolf" filename="Werewolf" versions="2"/>
+	<cart name="Wild Beast Battle" filename="WildBeastBattle" versions=""/>
+	<cart name="Wild Gunman" filename="WildGunman" versions=""/>
+	<cart name="World Rally Championship" filename="WorldRallyChampionship" versions=""/>
+	<cart name="World Cup Soccer" filename="WorldCupSoccer" versions="2"/>
+	<cart name="Wrecking Crew" filename="WreckingCrew" versions="2"/>
+	<cart name="Yie Ar Kung Fu" filename="YieArKungFu" versions=""/>
+	<cart name="Young Indiana Jones" filename="YoungIndianaJones" versions="3"/>
+	<cart name="Zombie Nation" filename="ZombieNation" new="true" versions=""/>
+	<cart name="Teenage Mutant Ninja Turtles 2, Teenage Mutant Ninja Turtles 3" filename="tmnt23" versions="4"/>
+	<cart name="2 in 1 (0216): Red Pig, Chip and Dale" filename="2in1_0216" versions=""/>
+	<cart name="2 in 1 (DS05): Castle of Dragon, Stick Hunter" filename="2in1_ds05" versions=""/>
+	<cart name="2 in 1 (FQ-001): Felix vs Jerry, Darkwing Duck 2" filename="2in1_fq001" versions=""/>
+	<cart name="2 in 1 (MQ-001): Psy Buster, American Race Cars" filename="2in1_mq001" versions=""/>
+	<cart name="2 in 1: Double Dragon 3, Super Contra" filename="2in1_n1" versions=""/>
+	<cart name="2 in 1 (RA-003): Punisher, Hunt For Red October" filename="2in1_RA003" new="true" versions=""/>
+	<cart name="2 in 1 (S120): FBI Policemen 2, Sword Master" filename="2in1_S120" versions=""/>
+	<cart name="2 in 1 (SY55): Zombie Nation, Low G Man" filename="2in1_sy55" versions=""/>
+	<cart name="2 in 1 (TG-004): Power Blade 2, Cliffhanger" filename="2in1_tg-004" versions=""/>
+	<cart name="2 in 1 (TH627): Terminator 2, Top Gun 2" filename="2in1_th627" versions=""/>
+	<cart name="2 in 1 (XA-002): Urban Strike, GhostBusters 2" filename="2in1_xa-002" versions=""/>
+	<cart name="2 in 1: Silk Worm, 1945" filename="2in1_1945" versions=""/>
+	<cart name="2 in 1 (JP25): Joe and Mac, Banana Prince" filename="2in1_jp25" versions=""/>
+	<cart name="2 in 1 (JT01): Jurassic Park, Felix The Cat" filename="2in1_jt01" versions=""/>
+	<cart name="2 in 1 (bs22): Boxing, World Cup Soccer" filename="2in1_bs22" versions=""/>
+	<cart name="2 in 1 (lw-002): Batman, Darkwing Duck 2" filename="2in1_lw002" versions=""/>
+	<cart name="2 in 1: Operation Wolf, Space Shadow" filename="2in1_uzi" versions=""/>
+	<cart name="3 Eyes (Mitsume Ga Tooru)" filename="3Eyes" versions=""/>
+	<cart name="3 in 1 (BS 129): Spiderman, Flintstones, Battletoads" filename="3in1_bs129" new="true" versions=""/>
+	<cart name="3 in 1 (CM-016): Teenage Mutant Ninja Turtles 3, Robocop 4, Chip and Dale" filename="3in1_cm016" versions=""/>
+	<cart name="3 in 1 (CM-017): Teenage Mutant Ninja Turtles 3, Darkwing Duck, Chip and Dale" filename="3in1_cm017" new="true" versions=""/>
+	<cart name="4 in 1 (AK-049): Eliminator Boat Duel, The Untouchables, Robocomp 4, Ghostbusters 2" filename="4in1_ak049" versions=""/>
+	<cart name="4 in 1 (AQ-001): Little Mermaid, Duck Tales 2, Prince of Persia, Top Gun 2" filename="4in1_aq001" versions=""/>
+	<cart name="4 in 1 (AR-002): Darkwing Duck 2, Tom and Jerry, The Hunt for Red October, Chase HQ" filename="4in1_ar002" versions=""/>
+	<cart name="4 in 1 (FB-06): Dream Master, Contra 6, Mitsume Gaa toru, Flash and Batman" filename="4in1_FB06" new="true" versions=""/>
+	<cart name="4 in 1 (CK-014): Darkwing Duck, Robocop 4, Tale Spin, Chip and Dale" filename="4in1_ck014" versions="2"/>
+	<cart name="4 in 1 (CK-015): Contra 6, Darkwing Duck, Robocop 4, Crossfire" filename="4in1_ck015" versions=""/>
+	<cart name="4 in 1 (CK-018): Chip and Dale, Chip and Dale 2, Operation Wolf, Tale Spin" filename="4in1_ck018" versions=""/>
+	<cart name="4 in 1 (CK-020): Darkwing Duck, Chip and Dale 2, Super Contra, Toxic Crusaders" filename="4in1_ck020" versions=""/>
+	<cart name="4 in 1 (CK-024): Darkwing Duck, Tom and Jerry,  Chip and Dale, Zen Intergalactic Ninja" filename="4in1_ck024" new="true" versions=""/>
+	<cart name="4 in 1: Teenage Mutant Ninja Turtles Tournament Fighters, Jurassic Bros, Mighty Final Fight, Chip and Dale 2" filename="4in1_n1" versions=""/>
+	<cart name="4 in 1(PU-001): X-Men, Prince of Persia, Rambo, Stick Hunter" filename="4in1_pu001" versions=""/>
+	<cart name="4 in 1: Tetris 1, Tetris 2, Flipull, Adventure Island" filename="4in1_xxx" versions=""/>
+	<cart name="4 in 1: Darkwing Duck, Robocop, Tom and Jerry, Chip and Dale" filename="4in1_xxx_v2" versions=""/>
+	<cart name="4 in 1 (SP777): Robocop, Robocop 3, Super Contra, Super Contra 6" filename="4in1_sp777" versions=""/>
+	<cart name="4 in 1 (st402): TaleSpin, Chip And Dale, Robocop 4, Silkworm" filename="4in1_st402" versions=""/>
+	<cart name="4 in 1: Darkwing Duck, Tom and Jerry, Robocop, Chip And Dale" filename="multi_superhik1" versions=""/>
+	<cart name="4 in 1 (ST403): Duck Tales 2, Side Pocket, Contra, Castlevania" filename="4in1_st403" versions=""/>
+	<cart name="7 in 1 (CM-011): 7 in 1: Darkwing Duck, TaleSpin, Chip and Dale, Spy vs Spy, Mickey Mouse, Seicross, Magic Block" filename="7in1_cm011" new="true" versions=""/>
+	<cart name="7 in 1 (CM-021): Ninja Cat, Darkwing Duck, Teenage Mutant Ninja Turtles, Castle Excellent, Solomon Key 2, Ghost Busters, Karate Kid" filename="7in1_cm021" versions=""/>
+	<cart name="8 in 1 (AB001): Prince of Persia, Contra, Duck Tales 2, Green Beret, Jackal, Fire Fighter, Mermaid, Side Pocket" filename="8in1_ab001" versions=""/>
+	<cart name="8 in 1 (RQ-168): Little Mermaid, Top Gun, Prince of Persia, F1 Race, Donkey Kong 3, Wild Gunman, Sky Destroyer, Galaxian" filename="8in1_RQ168" versions=""/>	
+	<cart name="8 in 1 (b-302): Contra, Life Force, Rush'n Attack, Side Pocket, Gun Smoke, Jackal, Son Son 2, Firebird" filename="8in1_b302" versions=""/>
+	<cart name="20 in 1: Bomberman, Hogan's Alley, Duck Hunt, Wild Gunman" filename="20in1" versions=""/>
+	<cart name="21 in 1: Pacman, Devil World, Road Fighter, Tank" filename="21in1_21a2" versions=""/>
+	<cart name="21 in 1: Gradign, Adventure Island, New Human, Bomberman" filename="21in1_21v5" versions="2"/>
+	<cart name="21 in 1: Wrecking Crew, Chexder, Xevious, Binary Land" filename="21in1_n2" versions=""/>
+	<cart name="28 in 1" filename="28in1" versions=""/>
+	<cart name="32 in 1: Pacman, Popeye, Mario Bros, Galaga, Star Force, Road Fighter, Wirestyle, Sky Destroyer" filename="32in1" versions=""/>
+	<cart name="35 in 1: Duck Hunt, Clay Shoot, Hogan Alley, Wild Gunman, Gang, Tank" filename="35in1_DendyJuniorBundle" versions=""/>
+	<cart name="35 in 1:" filename="35in1_version2" versions="2"/>
+	<cart name="35 in 1: Duck Hunt, Clay Shoot, Hogan Alley, Wild Gunman, Gang, Tank" filename="35in1super" versions=""/>
+	<cart name="35 in 1: Galaxian, Popeye, Adventure Island, Tank" filename="35in1_version3" versions=""/>	
+	<cart name="36 in 1: Ice Climber, Binary Land, Galaxian, Formation Z" filename="36in1" versions=""/>
+	<cart name="36 in 1: Galaxian, Balloon Fight, Ninja, Antarctic Adventure, Tank 1990, Road Fighter, Exerion" filename="36in1_v2" versions=""/>
+	<cart name="58 in 1" filename="58in1_1998R2" versions=""/>
+	<cart name="64 in 1" filename="64in1_93" versions=""/>
+	<cart name="76 in 1: Pinball, Urban Champion, Dig Dug, Excite Bike, Mappy, Circus Charlie, Waterpipe 1, Waterpipe 2, Big Apes 3, Tennis, Antarctic Adventure, Macross, Kung Fu, Combat, F1 Race, Road Fighter, Exerion, Twin Bee, Star Force, Formation Z, B-Wings, Ice Climber, Battle City, Mahjong 4, Bomberman, Pacman, Galaza, Front Line, Zippy Race, Popeye, Milk Nuts, 1942, Othello, Lode Runner, Lode Runner 2, Base Ball, Lunar Ball, Ninja , Millipede, Arabian, Balloon Fight, Chack'n'Pop, Galaxian, Sky Destroyer, Mahjong 2, Devil World, Binary Land, Pooyan, Warpman, Big Apes 1, Big Apes 2, Helicopter, Ninja 2, Clu Clu Land, City Connection, Burger Time, Golf, Gobang, Wrestle, Star Buster, Karateka, Duck Hunt, Wild Gunman, Hogan Alley, Mach Rider, King of Ghost, Gyrodine, Ninja 3, Mag-Max, Spartan, Wrecking Crew, Elevator Action, Xevious, Arkanoid, Galg, Tetris 2" filename="76in1Super" versions=""/>
+	<cart name="120 in 1 (из комплекта Dendy Classic)" filename="120in1" versions="2"/>
+	<cart name="200 in 1" filename="200in1_94" versions=""/>
+	<cart name="300 in 1" filename="300in1" versions=""/>
+	<cart name="400 in 1" filename="400in1_ch022" versions="2"/>
+	<cart name="400 in 1" filename="400in1_new" versions=""/>
+	<cart name="999 in 1" filename="999in1" versions=""/>
+	<cart name="5000 in 1" filename="5000in1_93" versions=""/>	
+	<cart name="5000 in 1" filename="5000in1" versions=""/>
+	<cart name="52000 in 1" filename="52000in1" versions=""/>
+	
+</data>
